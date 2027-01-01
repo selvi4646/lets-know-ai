@@ -7,4 +7,5 @@ langchain-google-genai
 faiss-cpu
 rank_bm25
 pypdf
-pydanticpip install -r requirements.txt
+pydantic
+python-multipart
